@@ -8,8 +8,7 @@
 
 # 📚 SOFTWARE ENGINEERING PROJECT
 
-## Sistem Informasi Absensi Event Kampus
-### Menggunakan Barcode Berbasis Web
+##PERANCANGAN SISTEM INFORMASI ABSENSI EVENT KAMPUS MENGGUNAKAN BARCODE BERBASIS WEB
 
 > Repository dokumentasi dan pengembangan proyek Rekayasa Perangkat Lunak Kelompok 11.
 

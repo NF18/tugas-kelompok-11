@@ -1,6 +1,6 @@
 # People Attend — Sistem Informasi Absensi Event Kampus
 
-Aplikasi web absensi satu event kampus berbasis barcode, mengikuti SRS yang diberikan dan referensi desain `foto_halaman` (tema ungu, sidebar, kartu statistik, tabel, dan halaman autentikasi).
+Aplikasi web absensi satu event kampus berbasis barcode
 
 ## Teknologi
 

@@ -1,9 +1,0 @@
-:{$PORT:80} {
-    root * /app
-    encode zstd gzip
-
-    @blocked path /.git* /.env* /.ht* /README.md /database/* /config.php
-    respond @blocked 404
-
-    php_server
-}

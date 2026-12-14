@@ -13,7 +13,7 @@ PERANCANGAN SISTEM INFORMASI ABSENSI EVENT KAMPUS MENGGUNAKAN BARCODE BERBASIS W
 > Repository dokumentasi dan pengembangan proyek Rekayasa Perangkat Lunak Kelompok 11.
 
 Repository ini berisi dokumentasi proses perancangan perangkat lunak, mulai dari analisis kebutuhan, pemodelan sistem, desain UI/UX, hingga konstruksi dan implementasi perangkat lunak.
-
+link website : https://absensi-seminar-kampus.vercel.app/index.php
 ---
 
 ## 🎯 Project Overview
